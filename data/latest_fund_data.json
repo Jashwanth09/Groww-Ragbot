@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "collection_metadata": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "source": "Groww",
     "total_schemes": 4,
     "data_quality_score": 0.6,
@@ -16,8 +16,8 @@
       },
       "key_metrics": {
         "nav": {
-          "value": 24.0,
-          "date": "2026-12-28",
+          "value": 28.0,
+          "date": "2026-12-29",
           "currency": "INR"
         },
         "minimum_sip": 0,
@@ -31,8 +31,8 @@
       },
       "source_data": {
         "url": "https://groww.in/mutual-funds/icici-prudential-dynamic-plan-direct-growth",
-        "scraped_at": "2026-12-28T12:29:56.578679",
-        "last_updated": "2026-12-28T12:29:56.578667"
+        "scraped_at": "2026-12-29T11:41:22.354477",
+        "last_updated": "2026-12-29T11:41:22.354469"
       }
     },
     {
@@ -43,8 +43,8 @@
       },
       "key_metrics": {
         "nav": {
-          "value": 24.0,
-          "date": "2026-12-28",
+          "value": 28.0,
+          "date": "2026-12-29",
           "currency": "INR"
         },
         "minimum_sip": 0,
@@ -58,8 +58,8 @@
       },
       "source_data": {
         "url": "https://groww.in/mutual-funds/icici-prudential-large-cap-fund-direct-growth",
-        "scraped_at": "2026-12-28T12:30:03.020833",
-        "last_updated": "2026-12-28T12:30:03.020820"
+        "scraped_at": "2026-12-29T11:41:29.186513",
+        "last_updated": "2026-12-29T11:41:29.186505"
       }
     },
     {
@@ -71,7 +71,7 @@
       "key_metrics": {
         "nav": {
           "value": 50.0,
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "currency": "INR"
         },
         "minimum_sip": 0,
@@ -85,8 +85,8 @@
       },
       "source_data": {
         "url": "https://groww.in/mutual-funds/icici-prudential-nifty-next-50-index-fund-direct-growth",
-        "scraped_at": "2026-12-28T12:30:09.206946",
-        "last_updated": "2026-12-28T12:30:09.206933"
+        "scraped_at": "2026-12-29T11:41:35.453009",
+        "last_updated": "2026-12-29T11:41:35.453001"
       }
     },
     {
@@ -97,8 +97,8 @@
       },
       "key_metrics": {
         "nav": {
-          "value": 24.0,
-          "date": "2026-12-28",
+          "value": 28.0,
+          "date": "2026-12-29",
           "currency": "INR"
         },
         "minimum_sip": 0,
@@ -112,8 +112,8 @@
       },
       "source_data": {
         "url": "https://groww.in/mutual-funds/icici-prudential-top-100-fund-direct-growth",
-        "scraped_at": "2026-12-28T12:30:15.325988",
-        "last_updated": "2026-12-28T12:30:15.325976"
+        "scraped_at": "2026-12-29T11:41:41.960569",
+        "last_updated": "2026-12-29T11:41:41.960561"
       }
     }
   ],
